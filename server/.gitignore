@@ -1,0 +1,7 @@
+node_modules
+dist
+
+# Secrets (keep .env.example committed)
+.env
+.env.local
+.env.*.local
